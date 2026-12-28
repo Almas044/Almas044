@@ -8,8 +8,7 @@
 
 <div align="center">
 
-  <!-- HERO BANNER (Local Custom Asset) -->
-  <img src="./assets/hero-banner.png" alt="ALMAS04 — Precision-Engineered Code and Applied AI" width="100%" />
+  
 
   <!-- OPTIONAL FALLBACK: Uncomment below and delete the <img> above if you prefer a dynamic remote SVG banner
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:3b82f6,100:06b6d4&height=180&section=header&text=almas04&fontSize=62&fontColor=f0f6fc&animation=fadeIn&fontAlignY=38&desc=Precision-Engineered%20Code%20%E2%80%A2%20Applied%20AI&descSize=17&descAlignY=62&descColor=22d3ee" alt="almas04 animated header banner" width="100%" />
