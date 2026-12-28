@@ -8,7 +8,8 @@
 
 <div align="center">
 
-  
+  <!-- HERO BANNER (Local Custom Asset) -->
+  <img src="./assets/hero-banner.png" alt="ALMAS04 — Precision-Engineered Code and Applied AI" width="100%" />
 
   <!-- OPTIONAL FALLBACK: Uncomment below and delete the <img> above if you prefer a dynamic remote SVG banner
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:3b82f6,100:06b6d4&height=180&section=header&text=almas04&fontSize=62&fontColor=f0f6fc&animation=fadeIn&fontAlignY=38&desc=Precision-Engineered%20Code%20%E2%80%A2%20Applied%20AI&descSize=17&descAlignY=62&descColor=22d3ee" alt="almas04 animated header banner" width="100%" />
@@ -16,9 +17,9 @@
 
   <br /><br />
 
-  <!-- ANIMATED TYPING SUBTITLE -->
+  <!-- ANIMATED TYPING HEADERS (NAME, USERNAME, & SPECIALIZATION) -->
   <a href="https://github.com/Almas044">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=680&height=42&lines=B.Tech+Computer+Engineering+%40+NMIMS;Full-Stack+Developer+%26+Rapid+Prototyper;Applied+AI+%26+Machine+Learning+Explorer;Formula+1+Enthusiast+%7C+Precision+Over+Hype;Engineering+Speed+Into+Every+Build" alt="Typing animation: B.Tech Computer Engineering at NMIMS, Full-Stack Developer, Applied AI Explorer, Formula 1 Enthusiast" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&height=46&lines=MAHAMMED+ALMAS+MANDLIK;almas04;Full-Stack+Developer+%26+Rapid+Prototyper;B.Tech+Computer+Engineering+%40+NMIMS;Applied+AI+%26+Machine+Learning+Explorer;Formula+1+Enthusiast+%7C+Precision+Over+Hype" alt="Typing animation: MAHAMMED ALMAS MANDLIK, almas04, Full-Stack Developer & Rapid Prototyper" />
   </a>
 
   <p>
