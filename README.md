@@ -37,6 +37,10 @@
     <img src="https://img.shields.io/badge/GitHub-Almas044-7c3aed?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0d1117" alt="GitHub Profile Almas044" />
   </a>
   &nbsp;
+  <a href="https://YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=ffffff&labelColor=0d1117" alt="Personal Portfolio" />
+  </a>
+  &nbsp;
   <img src="https://komarev.com/ghpvc/?username=Almas044&label=VIEWS&color=06b6d4&style=for-the-badge" alt="Profile view counter for Almas044" />
 
   <!-- OPTIONAL SOCIAL BADGES (Uncomment and replace placeholders with your real URLs)
@@ -47,10 +51,6 @@
   &nbsp;
   <a href="https://www.instagram.com/YOUR_INSTAGRAM_HANDLE">
     <img src="https://img.shields.io/badge/Instagram-Follow-ec4899?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=0d1117" alt="Instagram Profile" />
-  </a>
-  &nbsp;
-  <a href="https://YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=ffffff&labelColor=0d1117" alt="Personal Portfolio" />
   </a>
   -->
 
@@ -195,20 +195,21 @@ status:     "Building & shipping"</code></pre>
 <table>
   <tr>
     <td width="50%" valign="top">
-      <!-- Optional thumbnail: <img src="./assets/campus-lost-found.png" alt="Campus Lost and Found preview" width="100%" /> -->
-      <h3>Campus Lost &amp; Found</h3>
-      <p>Full-stack web app prototype built for a hackathon to help students report and recover lost campus items using an in-memory data store.</p>
+      <!-- Optional thumbnail: <img src="./assets/portfolio-preview.png" alt="Personal Portfolio Website preview" width="100%" /> -->
+      <h3>Personal Portfolio Website</h3>
+      <p>A personal developer portfolio showcasing my introduction, technical skills, featured projects, experience, and development journey through a modern and interactive web experience.</p>
       <p>
-        <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Node.js</code> <code>Express</code>
+        <!-- Add the exact languages/frameworks used in your portfolio repository -->
+        <code>Netlify</code>
       </p>
       <p>
-        <!-- Replace URL below with your direct repository URL when public -->
-        <a href="https://github.com/Almas044?tab=repositories">
-          <img src="https://img.shields.io/badge/Source%20Repo-Almas044-7c3aed?style=flat-square&logo=github&logoColor=white" alt="View Campus Lost & Found repository" />
+        <a href="https://YOUR_PORTFOLIO_URL">
+          <img src="https://img.shields.io/badge/Live%20Demo-Visit-06b6d4?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo of Personal Portfolio Website" />
         </a>
-        <!-- Optional Live Demo:
-        <a href="https://YOUR_LIVE_DEMO_URL">
-          <img src="https://img.shields.io/badge/Live%20Demo-Open-06b6d4?style=flat-square" alt="Live Demo" />
+        <!-- Optional Source Code badge (uncomment if the portfolio repository is public):
+        &nbsp;
+        <a href="https://github.com/Almas044/YOUR_PORTFOLIO_REPO">
+          <img src="https://img.shields.io/badge/Source%20Code-Almas044-7c3aed?style=flat-square&logo=github&logoColor=white" alt="View Personal Portfolio Website source code" />
         </a>
         -->
       </p>
@@ -268,7 +269,37 @@ status:     "Building & shipping"</code></pre>
 
 ---
 
-## 05 // GitHub Stats &amp; Telemetry
+## 05 // Personal Portfolio
+
+<div align="center">
+
+  <table>
+    <tr>
+      <td align="center" width="100%">
+        <h3>Explore My Developer Portfolio</h3>
+        <p>
+          My central online space for showcasing my work, technical skills, featured projects, and developer journey.
+        </p>
+        <!-- Optional preview screenshot: Save your portfolio screenshot to ./assets/portfolio-preview.png and uncomment below
+        <a href="https://YOUR_PORTFOLIO_URL">
+          <img src="./assets/portfolio-preview.png" alt="Almas Mandlik Personal Portfolio Preview" width="88%" />
+        </a>
+        <br /><br />
+        -->
+        <a href="https://YOUR_PORTFOLIO_URL">
+          <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Site-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=ffffff&labelColor=0d1117" alt="Visit Live Portfolio" />
+        </a>
+      </td>
+    </tr>
+  </table>
+
+</div>
+
+<br />
+
+---
+
+## 06 // GitHub Stats &amp; Telemetry
 
 <div align="center">
 
@@ -296,7 +327,7 @@ status:     "Building & shipping"</code></pre>
 
 ---
 
-## 06 // My Coding Journey
+## 07 // My Coding Journey
 
 <div align="center">
 
@@ -317,7 +348,7 @@ status:     "Building & shipping"</code></pre>
 
 ---
 
-## 07 // Pit Wall &amp; Philosophy
+## 08 // Pit Wall &amp; Philosophy
 
 > *"Build it to work. Refine it until it's fast. Ship it cleanly."*
 
@@ -329,7 +360,7 @@ status:     "Building & shipping"</code></pre>
 
 ---
 
-## 08 // Connect &amp; Collaborate
+## 09 // Connect &amp; Collaborate
 
 <div align="center">
 
