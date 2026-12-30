@@ -37,7 +37,7 @@
     <img src="https://img.shields.io/badge/GitHub-Almas044-7c3aed?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0d1117" alt="GitHub Profile Almas044" />
   </a>
   &nbsp;
-  <a href="https://YOUR_PORTFOLIO_URL">
+  <a href="https://superb-mousse-c6cd3c.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=ffffff&labelColor=0d1117" alt="Personal Portfolio" />
   </a>
   &nbsp;
@@ -203,7 +203,7 @@ status:     "Building & shipping"</code></pre>
         <code>Netlify</code>
       </p>
       <p>
-        <a href="https://YOUR_PORTFOLIO_URL">
+        <a href="https://superb-mousse-c6cd3c.netlify.app/">
           <img src="https://img.shields.io/badge/Live%20Demo-Visit-06b6d4?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo of Personal Portfolio Website" />
         </a>
         <!-- Optional Source Code badge (uncomment if the portfolio repository is public):
@@ -281,12 +281,12 @@ status:     "Building & shipping"</code></pre>
           My central online space for showcasing my work, technical skills, featured projects, and developer journey.
         </p>
         <!-- Optional preview screenshot: Save your portfolio screenshot to ./assets/portfolio-preview.png and uncomment below
-        <a href="https://YOUR_PORTFOLIO_URL">
+        <a href="https://superb-mousse-c6cd3c.netlify.app/">
           <img src="./assets/portfolio-preview.png" alt="Almas Mandlik Personal Portfolio Preview" width="88%" />
         </a>
         <br /><br />
         -->
-        <a href="https://YOUR_PORTFOLIO_URL">
+        <a href="https://superb-mousse-c6cd3c.netlify.app/">
           <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Site-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=ffffff&labelColor=0d1117" alt="Visit Live Portfolio" />
         </a>
       </td>
